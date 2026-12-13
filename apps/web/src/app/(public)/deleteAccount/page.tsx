@@ -23,7 +23,22 @@ export default function Home() {
           </p>
 
           <p>Tu solicitud será procesada en un plazo máximo de 7 días hábiles.</p>
-    
+
+          <h2 className="mt-8 text-2xl font-semibold">¿Qué datos se borran?</h2>
+          <p className="mt-2">Cuando eliminás tu cuenta, borramos:</p>
+          <ul className="mt-2 list-disc pl-6 space-y-1">
+            <li>Tu cuenta: correo, contraseña y el vínculo con Google o Apple si entraste así.</li>
+            <li>Tu perfil: nombre, peso, altura, fecha de nacimiento, objetivos, experiencia y lesiones que cargaste.</li>
+            <li>Tu actividad: rutinas, historial de ejercicios, asistencias, progreso de peso, resúmenes diarios, comidas, recetas favoritas y listas de compras.</li>
+            <li>Las recomendaciones que la app generó para vos y tus sesiones abiertas en otros dispositivos.</li>
+          </ul>
+
+          <h2 className="mt-8 text-2xl font-semibold">¿Qué datos se conservan?</h2>
+          <ul className="mt-2 list-disc pl-6 space-y-1">
+            <li>Los comentarios que nos mandaste y los mensajes que le escribiste a tu gimnasio se guardan sin tu nombre ni tu correo, así que ya no se pueden asociar a vos.</li>
+            <li>Si tu gimnasio te dio de alta como socio, el gimnasio conserva su propio registro.</li>
+          </ul>
+
         </div>
       </section>
 
